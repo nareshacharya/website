@@ -11,9 +11,10 @@ test('introduces the current role and links to work', () => {
   expect(screen.getByRole('link', { name: /explore my work/i })).toHaveAttribute('href', '/portfolio');
 });
 
-test('lists all eighteen approved articles and excludes older unreviewed copy', () => {
+test('lists all nineteen approved articles and excludes older unreviewed copy', () => {
   render(<MemoryRouter><Blogs /></MemoryRouter>);
-  expect(screen.getAllByRole('article')).toHaveLength(18);
+  expect(screen.getAllByRole('article')).toHaveLength(19);
+  expect(screen.getByRole('heading', { name: /Keep the bottom rung/i })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /Design for the worst hour/i })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /When the shop owner builds the app/i })).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: /Design for the phone people keep/i })).toBeInTheDocument();
