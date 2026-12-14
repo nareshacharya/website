@@ -31,6 +31,7 @@
     "start": "craco start",
     "prebuild": "npm run content:build",
     "build": "craco build",
+    "postbuild": "node scripts/prerender.mjs",
     "pretest": "npm run content:build",
     "test": "craco test"
   },
@@ -51,5 +52,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "jsdom": "^16.7.0"
   }
 }

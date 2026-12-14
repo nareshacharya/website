@@ -1,0 +1,26 @@
+{
+  "routes": [
+    {
+      "src": "^/(.+)/$",
+      "status": 308,
+      "headers": {
+        "Location": "/$1"
+      }
+    },
+    {
+      "src": "^/rss\\.xml$",
+      "headers": {
+        "content-type": "application/rss+xml; charset=utf-8"
+      },
+      "continue": true
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "^/(.*)$",
+      "status": 404,
+      "dest": "/404.html"
+    }
+  ]
+}

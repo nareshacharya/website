@@ -27,3 +27,5 @@ public/blogs/
 public/rss.xml
 content/blogs/drafts/
 .playwright-cli/
+public/llms.txt
+public/llms-full.txt

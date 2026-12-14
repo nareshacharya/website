@@ -1,0 +1,110 @@
+{
+  "site": "https://www.nareshpentapati.in",
+  "siteName": "Naresh Pentapati",
+  "defaultImage": "/images/og-image.png",
+  "defaultImageAlt": "Naresh Pentapati portfolio",
+  "summary": "UX and product leadership, from idea to implementation. Naresh Pentapati works across product discovery, UX design and frontend development, with writing on product thinking, UX design and AI.",
+  "pages": {
+    "/": {
+      "title": "Naresh Pentapati | UX & Product Leadership",
+      "description": "UX and product leadership, from idea to implementation.",
+      "lastmod": "2026-10-06"
+    },
+    "/about": {
+      "title": "About | Naresh Pentapati",
+      "description": "Learn about Naresh Pentapati’s experience across product discovery, UX design, frontend development and leadership.",
+      "lastmod": "2026-10-06"
+    },
+    "/portfolio": {
+      "title": "Work | Naresh Pentapati",
+      "description": "Explore product, enterprise UX and public safety work by Naresh Pentapati.",
+      "lastmod": "2026-10-06"
+    },
+    "/vision": {
+      "title": "Vision & Philosophy | Naresh Pentapati",
+      "description": "Naresh Pentapati’s perspective on design and product leadership.",
+      "lastmod": "2025-12-09"
+    },
+    "/contact": {
+      "title": "Contact | Naresh Pentapati",
+      "description": "Get in touch with Naresh Pentapati about product, UX and frontend work.",
+      "lastmod": "2026-10-06"
+    },
+    "/blogs": {
+      "title": "Articles & Writing | Naresh Pentapati",
+      "description": "Writing on product thinking, UX design and implementation by Naresh Pentapati."
+    }
+  },
+  "projects": {
+    "emidaddy": {
+      "title": "EMIdaddy",
+      "description": "EMIdaddy helps borrowers understand affordability, compare repayment scenarios and manage loans, from product definition to experience design and implementation.",
+      "listed": true
+    },
+    "realiq": {
+      "title": "realIQ",
+      "description": "realIQ is an invite-only product for exploring villages and land through a map-first experience, from product definition through design and implementation.",
+      "listed": true
+    },
+    "hekla": {
+      "title": "Hekla",
+      "description": "A validated proof of concept for turning natural-language prompts into Pega-connected application interfaces.",
+      "listed": true
+    },
+    "beetle": {
+      "title": "Beetle",
+      "description": "A prototype exploring a visual path from interface design to Pega-connected application components.",
+      "listed": true
+    },
+    "crowd-management": {
+      "title": "Crowd Management",
+      "description": "A real-time surveillance and crowd analytics platform that helps command centers monitor crowd density and trigger proactive alerts at public gatherings.",
+      "listed": true
+    },
+    "disaster-management": {
+      "title": "Disaster Management",
+      "description": "An operational command system that helps government agencies plan, coordinate and respond effectively during large-scale emergencies.",
+      "listed": true
+    },
+    "patrol-management": {
+      "title": "Patrol Management",
+      "description": "A city-wide patrol planning and tracking solution for beat optimization, real-time field visibility and operational accountability.",
+      "listed": true
+    },
+    "crime-analytics": {
+      "title": "Crime Analytics",
+      "description": "A data intelligence solution that visualizes crime heatmaps, patterns and risk zones so police departments can prevent crime, not just respond to it.",
+      "listed": false
+    },
+    "investigation-analytics": {
+      "title": "Investigation Analytics",
+      "description": "A data intelligence system giving investigators real-time access to link analysis, suspect profiling and crime scene intelligence in one place.",
+      "listed": false
+    },
+    "suspect-tracking": {
+      "title": "Suspect Tracking",
+      "description": "An AI-powered visual intelligence platform to detect, tag and trace vehicles and suspects using live video feeds across city-wide surveillance.",
+      "listed": false
+    },
+    "women-safety": {
+      "title": "Women Safety",
+      "description": "A mobile-first safety app offering real-time SOS alerts, trip tracking and access to police support.",
+      "listed": false
+    },
+    "crum-underwriting": {
+      "title": "Crum & Forster Underwriting",
+      "description": "A UX modernization initiative for a Pega-based Underwriting Workbench, with Constellation-aligned design improvements.",
+      "listed": true
+    },
+    "tal-service-portal": {
+      "title": "TAL Service Portal",
+      "description": "A 3-week UX deep-dive into two Pega portals, a customer service portal and an underwriting workbench, to improve usability, consistency and Constellation readiness.",
+      "listed": true
+    },
+    "asb-ux-assessment": {
+      "title": "ASB UX Assessment",
+      "description": "A UI/UX standardization initiative across 18+ Pega applications at a bank, focused on consistency, design governance and component reuse.",
+      "listed": true
+    }
+  }
+}
